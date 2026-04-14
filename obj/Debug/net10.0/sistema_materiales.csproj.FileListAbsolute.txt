@@ -1,0 +1,14 @@
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\bin\Debug\net10.0\sistema_materiales.exe
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\bin\Debug\net10.0\sistema_materiales.deps.json
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\bin\Debug\net10.0\sistema_materiales.runtimeconfig.json
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\bin\Debug\net10.0\sistema_materiales.dll
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\bin\Debug\net10.0\sistema_materiales.pdb
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.GeneratedMSBuildEditorConfig.editorconfig
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.AssemblyInfoInputs.cache
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.AssemblyInfo.cs
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.csproj.CoreCompileInputs.cache
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.dll
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\refint\sistema_materiales.dll
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.pdb
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.genruntimeconfig.cache
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\ref\sistema_materiales.dll
