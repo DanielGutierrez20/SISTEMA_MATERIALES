@@ -12,3 +12,4 @@ D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debu
 D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.pdb
 D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.genruntimeconfig.cache
 D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\ref\sistema_materiales.dll
+D:\FUNDAMENTOS_ALGORITMOS2\CSHARP\SISTEMA_MATERIALES\sistema_materiales\obj\Debug\net10.0\sistema_materiales.sourcelink.json
