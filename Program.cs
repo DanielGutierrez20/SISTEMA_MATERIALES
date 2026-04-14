@@ -1,31 +1,38 @@
-﻿// Versión 4: Clasificador Múltiple
+﻿//Versión 5: Sistema Avanzado con Resinas Especiales
 Console.WriteLine("-------------------------------------------------------");
 Console.WriteLine("++++++++++++++++++ 3D SERVICES S.A. +++++++++++++++++++");
-Console.WriteLine("++++++++++ SISTEMA DE CÁLCULO DE MATERIALES V4+++++++++++");
+Console.WriteLine("++++++++++ SISTEMA DE CÁLCULO DE MATERIALES V5 +++++++++");
 Console.WriteLine("-------------------------------------------------------");
 
 Console.Write("Ingrese el volumen de la pieza (ml): ");
 double volumen = double.Parse(Console.ReadLine());
-if (volumen > 500)
+// Condición Principal
+if (volumen <= 500)
 {
-Console.WriteLine("Categoría: RECHAZADA. Excede la capacidad (500 ml).");
-}
-else if (volumen > 300)
+Console.Write("Ingrese el costo base de la resina por ml ($): ");
+double costo_ml = double.Parse(Console.ReadLine());
+double costo_base = volumen * costo_ml;
+Console.WriteLine("\nTipos de Resina disponibles:");
+Console.WriteLine("1. Estándar (Sin recargo)");
+Console.WriteLine("2. Premium (Alta resistencia, +25% de recargo)");
+Console.Write("Seleccione el tipo de resina (1 o 2): ");
+int tipo_resina = int.Parse(Console.ReadLine());
+double costo_final = 0;
+// Condición Anidada (Dentro del bloque válido)
+if (tipo_resina == 2)
 {
-Console.WriteLine("Categoría: PIEZA GRANDE. Tiempo de impresión estimado: Alto.");
-}
-else if (volumen > 100)
-{
-Console.WriteLine("Categoría: PIEZA MEDIANA. Tiempo de impresión estimado: Medio.");
+costo_final = costo_base * 1.25;
+Console.WriteLine("\n-> Resina Premium seleccionada. Se aplicó recargo.");
 }
 else
 {
-Console.WriteLine("Categoría: PIEZA PEQUEÑA. Tiempo de impresión estimado: Bajo.");
+costo_final = costo_base;
+Console.WriteLine("\n-> Resina Estándar seleccionada.");
 }
-if (volumen <= 500)
+Console.WriteLine("Estado: ¡Aprobado para impresión!");
+Console.WriteLine($"El costo total final será: ${costo_final:F2}");
+}
+else
 {
-Console.Write("\nIngrese el costo de la resina por ml ($): ");
-double costo_ml = double.Parse(Console.ReadLine());
-double costo_total = volumen * costo_ml;
-Console.WriteLine($"El costo total será: ${costo_total:F2}");
+Console.WriteLine("¡Error! La pieza excede la capacidad máxima de la impresora (500 ml).");
 }
